@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FPS Booster</string>
+
+    <!-- Optimization labels -->
+    <string name="opt_kill_bg_name">Kill Background Apps</string>
+    <string name="opt_kill_bg_desc">Frees CPU &amp; RAM by killing idle background processes</string>
+
+    <string name="opt_wifi_name">WiFi High-Perf Lock</string>
+    <string name="opt_wifi_desc">Locks WiFi to full-power mode for lower ping in online games</string>
+
+    <string name="opt_brightness_name">OLED Brightness Tune</string>
+    <string name="opt_brightness_desc">Sets display to 85% brightness — reduces GPU load on OLED</string>
+
+    <string name="opt_fullscreen_name">Immersive Fullscreen</string>
+    <string name="opt_fullscreen_desc">Hides nav bar &amp; status bar for more render headroom</string>
+
+    <string name="opt_gc_name">GC Memory Hint</string>
+    <string name="opt_gc_desc">Requests JVM garbage collection to free heap memory</string>
+
+    <string name="opt_awake_name">Keep Screen Awake</string>
+    <string name="opt_awake_desc">Prevents screen sleep during your gaming session</string>
+</resources>

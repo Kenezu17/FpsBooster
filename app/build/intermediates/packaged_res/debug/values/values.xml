@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent_amber">#FFA500</color>
+    <color name="accent_blue">#4FA3E3</color>
+    <color name="accent_green">#00FF88</color>
+    <color name="accent_red">#FF4444</color>
+    <color name="bg_dark">#0A0C10</color>
+    <color name="bg_deeper">#060810</color>
+    <color name="card_bg">#0D1117</color>
+    <color name="card_stroke">#1E2530</color>
+    <color name="text_muted">#4A5568</color>
+    <color name="text_primary">#D0D6E0</color>
+    <string name="app_name">FPS Booster</string>
+    <string name="opt_awake_desc">Prevents screen sleep during your gaming session</string>
+    <string name="opt_awake_name">Keep Screen Awake</string>
+    <string name="opt_brightness_desc">Sets display to 85% brightness — reduces GPU load on OLED</string>
+    <string name="opt_brightness_name">OLED Brightness Tune</string>
+    <string name="opt_fullscreen_desc">Hides nav bar &amp; status bar for more render headroom</string>
+    <string name="opt_fullscreen_name">Immersive Fullscreen</string>
+    <string name="opt_gc_desc">Requests JVM garbage collection to free heap memory</string>
+    <string name="opt_gc_name">GC Memory Hint</string>
+    <string name="opt_kill_bg_desc">Frees CPU &amp; RAM by killing idle background processes</string>
+    <string name="opt_kill_bg_name">Kill Background Apps</string>
+    <string name="opt_wifi_desc">Locks WiFi to full-power mode for lower ping in online games</string>
+    <string name="opt_wifi_name">WiFi High-Perf Lock</string>
+    <style name="Theme.FpsBooster" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/accent_green</item>
+        <item name="colorPrimaryVariant">@color/bg_dark</item>
+        <item name="colorOnPrimary">#000000</item>
+        <item name="android:windowBackground">@color/bg_dark</item>
+        <item name="android:statusBarColor">@color/bg_dark</item>
+        <item name="android:navigationBarColor">@color/bg_dark</item>
+    </style>
+</resources>
